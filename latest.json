@@ -1,4 +1,4 @@
 {
-  "payload": "{\"schema\": 1, \"version\": \"1.2.26\", \"runtime\": 2, \"notes\": \"With Scene-aware captions the caption now changes exactly on your video cuts, also after you fix breaks. Script headings like Hook:, HOOK 1 -, (BODY), CTA and speaker names are understood and never appear in captions; unspoken script notes and directions are no longer added.\", \"size\": 412347, \"sha256\": \"3d68a087fbe99b17e68a2f8636ef8b9f4969f0d9abefbd2edfe9a787df679f80\", \"url\": \"https://raw.githubusercontent.com/rokas-web/kfs-captions-updates/main/updates/kfs-update-1.2.26.zip\"}",
-  "signature": "B0Yr4Q4zXsqp87feOF7NC334zPPJ6FPIwDNtSMeyYbmr+T/+wjpRvX/uAH9IziegX3QZxT17sMB3ks6hiQS+Bw=="
+  "payload": "{\"schema\": 1, \"version\": \"1.2.27\", \"runtime\": 2, \"notes\": \"Captions start exactly when the voice starts, also right after tight edits in the voiceover, and stay correct after you edit them in Review & add. A caption no longer appears early before its words.\", \"size\": 412969, \"sha256\": \"f44784f7455adb60a293b75dd3c4f4d5cf835bf21ddfbcdb8bf1810db5ea9f92\", \"url\": \"https://raw.githubusercontent.com/rokas-web/kfs-captions-updates/main/updates/kfs-update-1.2.27.zip\"}",
+  "signature": "8ooZfozTYCiPB6Jc98m4Zf59pi4x91RNuk2gAklnhBZBsyewBcgba/QHMCi0wNahFrGDelAq9kcBoggkE9zYAg=="
 }
