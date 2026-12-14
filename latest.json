@@ -1,4 +1,4 @@
 {
-  "payload": "{\"schema\": 1, \"version\": \"1.2.27\", \"runtime\": 2, \"notes\": \"Captions start exactly when the voice starts, also right after tight edits in the voiceover, and stay correct after you edit them in Review & add. A caption no longer appears early before its words.\", \"size\": 412969, \"sha256\": \"f44784f7455adb60a293b75dd3c4f4d5cf835bf21ddfbcdb8bf1810db5ea9f92\", \"url\": \"https://raw.githubusercontent.com/rokas-web/kfs-captions-updates/main/updates/kfs-update-1.2.27.zip\"}",
-  "signature": "8ooZfozTYCiPB6Jc98m4Zf59pi4x91RNuk2gAklnhBZBsyewBcgba/QHMCi0wNahFrGDelAq9kcBoggkE9zYAg=="
+  "payload": "{\"schema\": 1, \"version\": \"1.2.28\", \"runtime\": 2, \"notes\": \"Words you type into captions in Review & add are always added to the video, and missed sentences you type in fill the pause where they were said.\", \"size\": 414212, \"sha256\": \"5854788aae19f2af7e22e80ef33a5d70a0b181d35da6d1b7a5ea5a7e0f68c73a\", \"url\": \"https://raw.githubusercontent.com/rokas-web/kfs-captions-updates/main/updates/kfs-update-1.2.28.zip\"}",
+  "signature": "6JZ16IH/0c1fkzScy6B4ccgfDw0JOfjrCmYAg1DDngCFft8nuEQq4beay9nMy8SAlU6zcwDnXh9ncBbwq4xnBg=="
 }
